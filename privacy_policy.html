@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grillo Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, plain, trustworthy legal page for a playful app
+   IDEA: a well-set policy leaflet that ships inside the app box
+   PICTURE: a compact "what stays on your phone / what leaves it" split at the top
+   COLOUR and TYPE: Grillo violet #8B6CFF + pink #FF6FA3 accent on white / deep night #0D0F1E; Outfit + Inter
+   LAYOUT: brand band, data split, then numbered-free sections with a sticky link row */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0f1e);--ink:light-dark(#141526,#eceaf7);--dim:light-dark(#555872,#a9a7c2);--line:light-dark(#e6e4f2,#262844);--card:light-dark(#f6f4ff,#15172b);--v:#8b6cff;--pk:#ff6fa3;--ok:light-dark(#0f8a5f,#2ee6a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px);font-weight:800}
+h2{font-size:24px;font-weight:800;margin:40px 0 10px}
+h3{font-size:17px;font-weight:600;margin:20px 0 6px}
+p,li{max-width:68ch}
+a{color:var(--v);font-weight:600}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.top{background:linear-gradient(135deg,#2a1b5e,#8b6cff 60%,#ff6fa3);color:#fff}
+.top p{color:rgba(255,255,255,.88);margin:10px 0 0}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:22px;font:800 20px Outfit,sans-serif}
+.logo{width:40px;height:40px;border-radius:12px;background:#0d0f1e;display:grid;place-items:center}
+.wrap{max-width:1000px;margin:0 auto}
+.links{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);white-space:nowrap}
+.links a{flex:none;font-size:14px;text-decoration:none;color:var(--dim)}
+.links a:hover{color:var(--v)}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:-34px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.box h3{margin-top:0;display:flex;align-items:center;gap:10px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.box ul{margin:8px 0 0;padding-left:18px}
+.box li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Outfit,sans-serif;font-weight:600;background:var(--card)}
+.del{background:var(--card);border:2px solid var(--v);border-radius:20px;padding:24px;margin-top:16px}
+.del ol{padding-left:20px}
+.note{font-size:14px;color:var(--dim)}
+.mail{font-weight:600;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+html{scroll-padding-top:64px}
+@media(max-width:600px){.split{grid-template-columns:minmax(0,1fr);margin-top:-24px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band top">
+  <div class="wrap">
+    <div class="brand"><span class="logo"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b6cff"/><stop offset="1" stop-color="#ff6fa3"/></linearGradient></defs><circle cx="13" cy="13" r="9" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="4"/><path d="M13 4a9 9 0 1 1-8.5 6" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/></svg></span>Grillo</div>
+    <h1>Privacy Policy</h1>
+    <p>Grillo (package <code>com.mhlabstudio.unhook</code>) by MH Lab Studio. Effective 2 December 2026.</p>
+    <p>Short version: your app usage stays on your phone. Only the little you choose to share with friends goes online, and you can delete it any time.</p>
+  </div>
+</header>
+
+<nav class="links" aria-label="Sections">
+  <a href="#on-device">On your phone</a><a href="#online">What goes online</a><a href="#permissions">Permissions</a><a href="#purchases">Purchases</a><a href="#sharing">Sharing</a><a href="#retention">Keeping data</a><a href="#delete-data">Delete your data</a><a href="#children">Children</a><a href="#contact">Contact</a>
+</nav>
+
+<main class="band"><div class="wrap">
+  <div class="split">
+    <section class="box">
+      <h3><span class="dot" style="background:var(--ok)"></span>Stays on your phone</h3>
+      <ul>
+        <li>Which apps you use and for how long</li>
+        <li>Unlock counts and usage history</li>
+        <li>Your limits, schedules, focus sessions and badges</li>
+        <li>Roast cards and Wrapped summaries</li>
+      </ul>
+    </section>
+    <section class="box">
+      <h3><span class="dot" style="background:var(--pk)"></span>Goes online, only if you use Friends</h3>
+      <ul>
+        <li>A nickname and emoji avatar you pick</li>
+        <li>Your total screen time per day (no app names)</li>
+        <li>Unlocks per day and your daily goal</li>
+        <li>Leagues you create or join</li>
+      </ul>
+    </section>
+  </div>
+
+  <h2 id="on-device">Data that stays on your phone</h2>
+  <p>To show your screen time, Grillo reads Android's usage statistics after you grant <b>Usage access</b>. This includes app names, how long each app was in the foreground, and when the screen was unlocked. Grillo processes this only on your device and stores it in the app's private storage. It is never uploaded to us or anyone else.</p>
+  <p>Your rules (daily limits, mindful pauses, focus mode, schedules, doomscroll alerts), badges, settings and language choice are also stored only on your device.</p>
+
+  <h2 id="online">Data that goes online (Friends and Leagues)</h2>
+  <p>The Friends tab is optional. To make it work, Grillo signs you in to Google Firebase <b>anonymously</b>: no email, phone number or password is asked for. Firebase gives your install a random ID.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Data</th><th>Why</th><th>Who can see it</th></tr></thead>
+    <tbody>
+      <tr><td>Random anonymous ID</td><td>To know which profile is yours</td><td>Only used by the app</td></tr>
+      <tr><td>Nickname and emoji</td><td>To show you on leaderboards</td><td>Members of your leagues</td></tr>
+      <tr><td>Total screen time per day, unlocks per day, daily goal (last 14 days at most)</td><td>To rank league members</td><td>Members of your leagues</td></tr>
+      <tr><td>League name, 6-letter code, member IDs</td><td>To run the league</td><td>People with the code</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>App names and per-app usage are <b>never</b> uploaded. This data is stored by Google Firebase (Cloud Firestore), sent over encrypted connections (HTTPS/TLS), and protected by rules that let only you change your own profile.</p>
+
+  <h2 id="permissions">Permissions and why Grillo needs them</h2>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Permission</th><th>Used for</th></tr></thead>
+    <tbody>
+      <tr><td>Usage access</td><td>Measuring screen time, unlocks and the app you are using right now</td></tr>
+      <tr><td>Display over other apps</td><td>Showing the block screen when a limit, focus session or schedule is active</td></tr>
+      <tr><td>Notifications</td><td>Limit warnings, doomscroll alerts, focus results and the morning roast</td></tr>
+      <tr><td>Foreground service</td><td>Keeping your limits and schedules working while you use other apps, with a visible notification</td></tr>
+      <tr><td>Run at startup</td><td>Turning your rules back on after the phone restarts</td></tr>
+      <tr><td>Internet</td><td>Friends and Leagues, and Google Play purchases</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Grillo does not use Accessibility services, does not read your messages, screens, passwords or keyboard input, and does not access location, contacts, camera, microphone or files.</p>
+
+  <h2 id="purchases">Purchases</h2>
+  <p>Grillo Premium is sold through Google Play billing. Google handles the payment, including cards, mobile balance or other methods Google offers. We never see your card or wallet details. The app only receives whether your purchase is active, so Premium features can unlock.</p>
+
+  <h2 id="sharing">Ads, analytics and selling data</h2>
+  <p>Grillo shows no ads, includes no advertising or analytics SDKs, and does not sell or rent your data. We use these services only to run the app: Google Firebase (anonymous sign-in and database) and Google Play (downloads and purchases). Their own policies apply: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
+  <p>When you share a roast card or Wrapped image, it is an image created on your phone and sent with Android's share menu to the app you pick. We do not receive a copy.</p>
+
+  <h2 id="retention">How long data is kept</h2>
+  <ul>
+    <li>On-device data stays until you clear the app's data or uninstall Grillo.</li>
+    <li>Online daily totals are limited to the last 14 days and replaced as new days arrive.</li>
+    <li>Your online profile and league memberships are kept until you delete them, as described below.</li>
+  </ul>
+
+  <h2 id="delete-data">Delete your Grillo data</h2>
+  <div class="del">
+    <p><b>In the app (instant):</b></p>
+    <ol>
+      <li>Open Grillo and go to the <b>Today</b> tab.</li>
+      <li>Tap the <b>Settings</b> icon.</li>
+      <li>Tap <b>Delete my data</b> and confirm.</li>
+    </ol>
+    <p>This removes your online profile (nickname, emoji, daily totals, unlocks and goal), removes you from every league, deletes leagues where you are the only member, and deletes your anonymous account.</p>
+    <p><b>Without the app:</b> email <span class="mail" id="contact-mail">ADD-YOUR-EMAIL-HERE</span> with the subject <b>Delete my Grillo data</b>. Include your nickname and a league code if you have one, so we can find your profile. We delete it within 30 days and reply to confirm.</p>
+    <p class="note">Data stored only on your phone is removed when you clear Grillo's data in Android Settings or uninstall the app. Google Play keeps its own purchase records under Google's policy.</p>
+  </div>
+
+  <h2 id="children">Children</h2>
+  <p>Grillo is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child has used the Friends feature, contact us and we will delete that data.</p>
+
+  <h2 id="changes">Changes to this policy</h2>
+  <p>If we change this policy, we will update the effective date above. Important changes will also be shown in the app.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>MH Lab Studio, Pakistan. Email: <span class="mail">ADD-YOUR-EMAIL-HERE</span></p>
+</div></main>
+
+<footer class="band"><div class="wrap">© 2026 MH Lab Studio · Grillo: screen time with a roast</div></footer>
+</body>
+</html>
